@@ -2,4 +2,4 @@ hub metTHP1_methylation
 shortLabel THP1 methylation
 longLabel ONT methylation THP-1 differentiation (Mono vs Mac, basal vs LPS)
 genomesFile genomes.txt
-email danilo@email.com
+email danilo.ceschin@iucbc.edu.ar
