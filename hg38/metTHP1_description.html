@@ -1,7 +1,62 @@
-<h2>THP1 methylation hub</h2>
-<p>Oxford Nanopore-derived DNA methylation tracks from THP-1 monocytes and macrophages under basal and LPS-stimulated conditions.</p>
+<h2>THP-1 DNA methylation track hub</h2>
+
+<p>
+This UCSC Track Hub contains Oxford Nanopore-derived DNA methylation profiles generated from THP-1 cells across monocyte and macrophage states, including basal and LPS-stimulated conditions. Tracks are provided in <em>bigMethyl</em> format for efficient visualization in the UCSC Genome Browser.
+</p>
+
+<h3>Biological context</h3>
+
+<p>
+THP-1 is a widely used human monocytic cell line that can be differentiated into macrophage-like cells and stimulated with inflammatory cues such as lipopolysaccharide (LPS). This dataset was assembled to enable locus-level exploration of DNA methylation dynamics associated with monocyte-to-macrophage differentiation and inflammatory activation.
+</p>
+
+<h3>Samples included</h3>
+
 <ul>
-  <li>Genome assembly: hg38</li>
-  <li>Track type: bigMethyl</li>
-  <li>Conditions: Mono, Mac basal, Mac LPS</li>
+  <li><strong>Monocytes</strong>: Mono-1, Mono-2</li>
+  <li><strong>Macrophages, basal</strong>: Mac-1 basal, Mac-2 basal, Mac-3 basal</li>
+  <li><strong>Macrophages, LPS-stimulated</strong>: Mac-1 LPS, Mac-2 LPS</li>
 </ul>
+
+<h3>Data processing</h3>
+
+<p>
+Input files were generated in bedMethyl-compatible format and converted to UCSC-compatible <em>bigMethyl</em> tracks. During preprocessing, chromosome naming was normalized to UCSC conventions, unsupported contigs absent from the selected assembly chromosome sizes file were excluded, and BED score values were constrained to the valid UCSC range. Final tracks were converted using <code>bedToBigBed</code> with a bedMethyl-compatible AutoSQL schema.
+</p>
+
+<h3>Track interpretation</h3>
+
+<p>
+Each displayed item corresponds to a methylation call summarized at genomic resolution in bedMethyl/bigMethyl format. Tracks are intended for comparative visual inspection of regional methylation patterns across conditions and replicates. Visualization is particularly useful at loci related to monocyte/macrophage identity, inflammatory signaling, lipid metabolism, and atherosclerosis-relevant pathways.
+</p>
+
+<h3>Genome assembly</h3>
+
+<p>
+All tracks in this hub are aligned to the <strong>hg38</strong> human genome assembly and should be visualized only in the matching UCSC genome build.
+</p>
+
+<h3>Recommended use</h3>
+
+<p>
+This hub is best suited for:
+</p>
+
+<ul>
+  <li>visual comparison of methylation profiles between monocytes and macrophages,</li>
+  <li>inspection of basal versus inflammatory states,</li>
+  <li>candidate-locus exploration in regulatory regions, promoters, and gene bodies,</li>
+  <li>generation of browser snapshots for figures, supplementary material, and hypothesis development.</li>
+</ul>
+
+<h3>Citation and contact</h3>
+
+<p>
+If this resource is used in presentations, internal reports, or manuscripts, please cite the corresponding study or dataset description when available. For questions regarding data generation, processing, or interpretation, contact:
+</p>
+
+<p>
+<strong>Danilo Ceschin</strong><br>
+IUCBC / CIMETSA<br>
+danilo.ceschin@iucbc.edu.ar
+</p>
