@@ -101,7 +101,7 @@ parent metTHP1_AS
 type bigMethyl
 shortLabel AS Mono-1
 longLabel Adaptive Sampling Monocyte replicate 1
-bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/sample_11_12_AS.bb
+bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/1.Mono-1_AS.bb
 subGroups cellType=Mono condition=NA replicate=rep1
 visibility pack
 
@@ -110,7 +110,7 @@ parent metTHP1_AS
 type bigMethyl
 shortLabel AS Mono-2
 longLabel Adaptive Sampling Monocyte replicate 2
-bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/sample_13_14_AS.bb
+bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/2.Mono-2_AS.bb
 subGroups cellType=Mono condition=NA replicate=rep2
 visibility pack
 
@@ -119,7 +119,7 @@ parent metTHP1_AS
 type bigMethyl
 shortLabel AS Mac-1 basal
 longLabel Adaptive Sampling Macrophage basal replicate 1
-bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/sample_15_16_AS.bb
+bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/3.Mac-1-basal_AS.bb
 subGroups cellType=Mac condition=Basal replicate=rep1
 visibility pack
 
@@ -128,7 +128,7 @@ parent metTHP1_AS
 type bigMethyl
 shortLabel AS Mac-2 basal
 longLabel Adaptive Sampling Macrophage basal replicate 2
-bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/sample_17_18_AS.bb
+bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/4.Mac-2-basal_AS.bb
 subGroups cellType=Mac condition=Basal replicate=rep2
 visibility pack
 
@@ -137,7 +137,7 @@ parent metTHP1_AS
 type bigMethyl
 shortLabel AS Mac-3 basal
 longLabel Adaptive Sampling Macrophage basal replicate 3
-bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/sample_19_20_AS.bb
+bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/5.Mac-3-basal_AS.bb
 subGroups cellType=Mac condition=Basal replicate=rep3
 visibility pack
 
@@ -146,7 +146,7 @@ parent metTHP1_AS
 type bigMethyl
 shortLabel AS Mac-1 LPS
 longLabel Adaptive Sampling Macrophage LPS replicate 1
-bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/sample_21_22_AS.bb
+bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/6.Mac-1-LPS_AS.bb
 subGroups cellType=Mac condition=LPS replicate=rep1
 visibility pack
 
@@ -155,6 +155,6 @@ parent metTHP1_AS
 type bigMethyl
 shortLabel AS Mac-2 LPS
 longLabel Adaptive Sampling Macrophage LPS replicate 2
-bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/sample_23_24_AS.bb
+bigDataUrl https://github.com/daniloceschin/metTHP1/releases/download/v2.0-methylation-AS/7.Mac-2-LPS_AS.bb
 subGroups cellType=Mac condition=LPS replicate=rep2
 visibility pack
