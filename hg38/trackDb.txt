@@ -15,6 +15,7 @@ subGroup3 replicate Replicate rep1=Rep1 rep2=Rep2 rep3=Rep3
 dimensions dimX=cellType dimY=condition dimA=replicate
 sortOrder cellType=+ condition=+ replicate=+
 html metTHP1_description.html
+priority 1
 
 track Mono1
 parent metTHP1
@@ -95,6 +96,7 @@ subGroup3 replicate Replicate rep1=Rep1 rep2=Rep2 rep3=Rep3
 dimensions dimX=cellType dimY=condition dimA=replicate
 sortOrder cellType=+ condition=+ replicate=+
 html metTHP1_description.html
+priority 2
 
 track AS_Mono1
 parent metTHP1_AS
